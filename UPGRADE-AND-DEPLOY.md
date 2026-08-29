@@ -51,7 +51,7 @@ Your local `.env` should now look like:
 
 ```
 DASHBOARD_PASSWORD=your_password
-TWILIO_ACCOUNT_SID=AC3572323ddd1b6e81f4a387a751ae7645
+TWILIO_ACCOUNT_SID=ACxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 TWILIO_AUTH_TOKEN=your_rotated_token
 BASE_URL=
 PORT=3000
@@ -69,7 +69,7 @@ Open http://localhost:3000 and check:
 
 1. The stuck white overlay is gone and buttons are clickable
 2. Go to **Settings** — there's now a "Messaging Service SID" field
-3. Paste `MG97734460b07914a28e433f34fb08fd48` into it and save
+3. Paste your Messaging Service SID (from Twilio console) into it and save
 4. If you have an existing database, confirm your clients and contacts are all still there
 5. Check the terminal — you should see `Twilio connected — live sending enabled.` (not "SIMULATION MODE") if your credentials are set
 
@@ -105,7 +105,7 @@ Railway → Variables. Add each one:
 
 ```
 DASHBOARD_PASSWORD    your_password
-TWILIO_ACCOUNT_SID    AC3572323ddd1b6e81f4a387a751ae7645
+TWILIO_ACCOUNT_SID    ACxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 TWILIO_AUTH_TOKEN     your_rotated_token
 DB_PATH               /app/data/shopflow.db
 PORT                  3000
