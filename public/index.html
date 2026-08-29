@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopFlow — Messaging Automation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand">
+    <div class="brand-mark">SF</div>
+    <div>
+      <div class="brand-name">ShopFlow</div>
+      <div class="brand-sub">by Chicagoland Digital</div>
+    </div>
+  </div>
+
+  <label class="client-label">Client</label>
+  <select id="clientSelect" hidden></select>
+  <button class="btn ghost small" id="newClientBtn" hidden>+ Add client</button>
+
+  <nav id="nav">
+    <button data-view="dashboard" class="active">Dashboard</button>
+    <button data-view="checkout">Service check-out</button>
+    <button data-view="contacts">Contacts</button>
+    <button data-view="campaigns">Campaigns</button>
+    <button data-view="inbox">Inbox</button>
+    <button data-view="automations">Automations</button>
+    <button data-view="settings">Settings</button>
+  </nav>
+
+  <div class="sim-badge" id="simBadge" hidden>Simulation mode — no texts are actually sent</div>
+</aside>
+
+<main id="main">
+  <!-- views injected by app.js -->
+</main>
+
+<div class="modal-backdrop" id="modalBackdrop" hidden>
+  <div class="modal" id="modalBox"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
