@@ -28,10 +28,12 @@ async function loadClients() {
 
   if (singleMode) {
     sel.style.display = 'none';
-    addBtn.style.display = 'none';
     if (clients.length) {
       clientId = clients[0].id;
       clientLabel.textContent = clients[0].business_name || 'Business';
+      addBtn.style.display = 'none';
+    } else {
+      addBtn.style.display = '';
     }
     return;
   }
