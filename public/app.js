@@ -55,7 +55,7 @@ $('#clientSelect').addEventListener('change', e => { clientId = +e.target.value;
 $('#newClientBtn').addEventListener('click', () => {
   openModal(`
     <h2>Add a client</h2>
-    <div class="field"><label>Business name</label><input id="m_bn" placeholder="Palella's Auto Body"></div>
+    <div class="field"><label>Business name</label><input id="m_bn" placeholder="OK1 Automotive"></div>
     <div class="field"><label>Owner name</label><input id="m_on" placeholder="Dan"></div>
     <div class="field"><label>Twilio phone number</label><input id="m_tn" placeholder="+18475551234">
       <div class="hint">Leave blank for now if you haven't bought their number yet.</div></div>
