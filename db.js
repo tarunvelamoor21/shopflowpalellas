@@ -110,6 +110,18 @@ try {
   console.error('Migration check failed:', e.message);
 }
 
+// Rename this deployment's previous Palella's branding at startup.
+const oldNameMatches = db.prepare(
+  `SELECT id, business_name FROM clients WHERE lower(business_name) LIKE '%palella%'`
+).all();
+if (oldNameMatches.length) {
+  const rename = db.prepare(`UPDATE clients SET business_name=? WHERE id=?`);
+  for (const client of oldNameMatches) {
+    rename.run('OK1 Automotive', client.id);
+  }
+  console.log(`Migration: renamed ${oldNameMatches.length} Palella's client record(s) to OK1 Automotive`);
+}
+
 // ---------- helpers ----------
 
 function normalizePhone(raw) {
